@@ -1,0 +1,15 @@
+export const theme = {
+  cream: '#FFF6E9',
+  cream2: '#FBEED3',
+  paper: '#FFFBF2',
+  brown: '#2B1A12',
+  brownSoft: '#5A4034',
+  red: '#B5341F',
+  redDark: '#7A1F14',
+  turmeric: '#F2A81D',
+  leaf: '#2E7D32',
+  line: '#EBD9BC',
+  radius: '14px',
+  radiusSm: '9px',
+  shadow: '0 14px 34px rgba(90, 40, 15, 0.14)',
+};
